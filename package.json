@@ -1,0 +1,28 @@
+{
+  "name": "fin-sys1-edge",
+  "version": "0.1.0",
+  "description": "Sub-20ms offline System-1 financial SMS, receipt parser, PII masker, and card-reward router",
+  "type": "module",
+  "main": "./src/index.ts",
+  "bin": {
+    "fin-sys1-edge": "./bin/fin-sys1-edge.ts"
+  },
+  "scripts": {
+    "test": "node --test test/suite.test.ts",
+    "benchmark": "node scripts/benchmark.ts"
+  },
+  "keywords": [
+    "fintech",
+    "privacy",
+    "pii-redaction",
+    "sms-parser",
+    "card-rewards",
+    "edge-ai",
+    "system-1"
+  ],
+  "author": "Amit Gupta",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
