@@ -1,11 +1,11 @@
 {
-  "name": "fin-sys1-edge",
+  "name": "finedge",
   "version": "0.1.0",
-  "description": "Sub-20ms offline System-1 financial SMS, receipt parser, PII masker, and card-reward router",
+  "description": "FinEdge — Sub-20ms offline financial SMS, receipt parser, PII masker, and card-reward router",
   "type": "module",
   "main": "./src/index.ts",
   "bin": {
-    "fin-sys1-edge": "./bin/fin-sys1-edge.ts"
+    "finedge": "./bin/fin-sys1-edge.ts"
   },
   "scripts": {
     "test": "node --test test/suite.test.ts",
