@@ -1,7 +1,7 @@
 {
   "name": "finedge",
   "version": "0.1.0",
-  "description": "FinEdge — Sub-20ms offline financial SMS, receipt parser, PII masker, and card-reward router",
+  "description": "FinEdge \u2014 Sub-20ms offline financial SMS, receipt parser, PII masker, and card-reward router",
   "type": "module",
   "main": "./src/index.ts",
   "bin": {
@@ -21,7 +21,7 @@
     "system-1"
   ],
   "author": "Amit Gupta",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "engines": {
     "node": ">=22.0.0"
   }
