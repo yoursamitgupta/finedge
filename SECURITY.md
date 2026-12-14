@@ -11,4 +11,4 @@ Sub-1ms regex PII masking runs before intent classification or local storage.
 | :--- | :--- |
 | `main` / latest | Yes |
 
-Please report security vulnerabilities privately to **amitgupta.tci@gmail.com** (48-hour acknowledgment SLA).
+Please report security vulnerabilities privately to **32707843+yoursamitgupta@users.noreply.github.com** (48-hour acknowledgment SLA).
